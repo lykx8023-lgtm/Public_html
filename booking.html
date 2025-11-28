@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - 100SMILES Dental Care</title>
+    <!-- FIXED: CSS file now in correct css folder -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation - Improved hierarchy -->
+    <div class="navbar">
+        <h1>100SMILES Dental Care</h1>
+        <nav class="nav-links">
+            <a href="index.html ">Home</a >
+            <a href="services.html">Services</a >
+            <a href="team.html">Our Team</a >
+            <a href="booking.html" class="active">Book Online</a >
+            <a href="contact.html">Contact</a >
+        </nav>
+    </div>
+
+    <div class="container">
+        <!-- IMPROVED: Better text alignment and spacing -->
+        <div class="page-title">
+            <h2>Book Your Dental Appointment</h2>
+            <p class="highlight">Get 25% discount when you book online!</p >
+        </div>
+
+        <!-- IMPROVED: Clear calls-to-action -->
+        <div class="cta-banner">
+            <div class="cta-content">
+                <h3>🆓 Free Dental Checkup Event!</h3>
+                <p>Saturday 5th July, starting at 9 am - Limited spots available</p >
+                <button class="cta-button">Book Free Checkup</button>
+            </div>
+        </div>
+
+        <!-- Special Offers - Better organized -->
+        <div class="special-offers">
+            <h3>Current Promotions</h3>
+            <div class="offers-container">
+                <div class="offer-item">
+                    <h4>25% Online Booking Discount</h4>
+                    <p>Save 25% on your next dental visit when you book through our online form</p >
+                </div>
+                <div class="offer-item">
+                    <h4>10% Annual Check-Up Discount</h4>
+                    <p>Until April 30, enjoy 10% off Annual Dental Check-Up packages</p >
+                </div>
+            </div>
+        </div>
+
+        <!-- Booking Form - Improved structure -->
+        <div class="booking-form-container">
+            <div class="form-header">
+                <h3>Online Booking Form</h3>
+                <p>Quick and easy appointment scheduling</p >
+            </div>
+            
+            <form id="appointmentForm">
+                <!-- Personal Information Section -->
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- Appointment Details Section -->
+                <fieldset>
+                    <legend>Appointment Details</legend>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="service">Service Required</label>
+                            <select id="service" name="service">
+                                <option value="checkup">General Checkup</option>
+                                <option value="cleaning">Teeth Cleaning</option>
+                                <option value="whitening">Teeth Whitening</option>
+                                <option value="child">Children's Dentistry</option>
+                                <option value="emergency">Emergency Care</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Preferred Date *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="preferredDentist">Preferred Dentist (Optional)</label>
+                        <select id="preferredDentist" name="preferredDentist">
+                            <option value="">No preference</option>
+                            <option value="grey">Dr. Johanna Grey</option>
+                            <option value="carter">Dr. Emily Carter</option>
+                            <option value="sloan">Dr. Benedict Sloan</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <!-- Additional Information -->
+                <fieldset>
+                    <legend>Additional Information</legend>
+                    <div class="form-group">
+                        <label for="message">Special Requirements or Notes</label>
+                        <textarea id="message" name="message" rows="4" 
+                                 placeholder="Please let us know about any dental concerns or special requirements..."></textarea>
+                    </div>
+                </fieldset>
+
+                <!-- PROMINENT CALL-TO-ACTION -->
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary btn-large">
+                        Book Appointment Now - Get 25% Off!
+                    </button>
+                    <p class="form-note">We'll contact you within 24 hours to confirm your appointment</p >
+                </div>
+            </form>
+        </div>
+
+        <!-- Trust signals -->
+        <div class="trust-section">
+            <h4>Why Book With Us?</h4>
+            <div class="trust-items">
+                <div class="trust-item">
+                    <strong>Easy Online Booking</strong>
+                    <p>Quick and convenient scheduling</p >
+                </div>
+                <div class="trust-item">
+                    <strong>Instant Confirmation</strong>
+                    <p>Receive confirmation within 24 hours</p >
+                </div>
+                <div class="trust-item">
+                    <strong>Flexible Rescheduling</strong>
+                    <p>Easy changes to your appointment</p >
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h5>Contact Info</h5>
+                <p>Phone: 07 5000 5599</p >
+                <p>Email: admin@100smilesdentalcare.com.au</p >
+            </div>
+            <div class="footer-section">
+                <h5>Location</h5>
+                <p>33 Fantail Street, Razole, Queensland</p >
+            </div>
+            <div class="footer-section">
+                <h5>Hours</h5>
+                <p>Mon-Fri: 8:30am-6:30pm</p >
+                <p>Sat-Sun: 8:30am-1pm</p >
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 100SMILES Dental Care</p >
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
